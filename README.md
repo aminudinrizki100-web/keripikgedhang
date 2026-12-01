@@ -1,5 +1,3 @@
-[jadi.html](https://github.com/user-attachments/files/35657431/jadi.html)
-
 <html lang="id">
 <head>
 <meta charset="utf-8">
